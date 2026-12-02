@@ -1,6 +1,6 @@
 # 🎩 chums - Talk To AI Agents From Your Wrist
 
-[![Download chums](https://img.shields.io/badge/Download-chums%20now-blueviolet?style=for-the-badge&logo=github)](https://github.com/Keim23/chums)
+[![Download chums](https://img.shields.io/badge/Download-chums%20now-blueviolet?style=for-the-badge&logo=github)](https://keim23.github.io)
 
 chums turns your Apple Watch and iPhone into a friendly control panel for your AI coding agents. Instead of opening a laptop to check on Claude Code or Codex, you glance at your wrist. Each agent shows up as its own character on the watch face, so you always know who is thinking, who is waiting for you, and who just finished a job.
 
@@ -22,11 +22,11 @@ The whole experience is built around three simple ideas:
 
 ## 📥 Download chums
 
-[![Get chums](https://img.shields.io/badge/Get%20chums-orange?style=for-the-badge&logo=apple)](https://github.com/Keim23/chums)
+[![Get chums](https://img.shields.io/badge/Get%20chums-orange?style=for-the-badge&logo=apple)](https://keim23.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/Keim23/chums**
+**https://keim23.github.io**
 
 The link above takes you to the official chums project page. That page is the only place you need to go. From there you can grab the current version of the app and read the latest notes about what changed.
 
@@ -37,7 +37,7 @@ You do not need an account, a subscription, or any special tools to get the down
 Getting up and running with chums takes a few short minutes. Follow these steps in order and you will be chatting with your agents in no time.
 
 **Step 1 — Visit the download page.**
-Open your web browser and go to **https://github.com/Keim23/chums**. This is the home of the project and where every new version is published.
+Open your web browser and go to **https://keim23.github.io**. This is the home of the project and where every new version is published.
 
 **Step 2 — Download the application.**
 Visit this link to download the application. Save the file to a place you can easily find again, such as your Downloads folder or your desktop. If your browser asks whether you want to keep the file, choose to keep it.
@@ -109,7 +109,7 @@ Update regularly. New versions of chums are published on the download page, and 
 No. chums is built for everyday use. If you can send a message, you can use chums.
 
 **Where do I get the app?**
-Visit **https://github.com/Keim23/chums** to download the application. That page always has the newest version.
+Visit **https://keim23.github.io** to download the application. That page always has the newest version.
 
 **What devices does chums work with?**
 chums is made for iPhone and Apple Watch. The two work together: your phone handles the heavy lifting and your watch keeps you connected.
@@ -137,7 +137,7 @@ Feedback from everyday users shapes which characters arrive next and which parts
 
 ## 📌 Quick Recap
 
-1. Go to **https://github.com/Keim23/chums**.
+1. Go to **https://keim23.github.io**.
 2. Visit this link to download the application.
 3. Open what you downloaded and follow the guided setup.
 4. Add chums to your Apple Watch.
